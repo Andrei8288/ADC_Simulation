@@ -6,7 +6,7 @@ Description:
 	The Lidar RSI models different reflection types depending on material, color and sensor specification.
 	Effects can be visualized by switching to the Colormap view.
 	The scanpoints can be visualized on black background as well.
-Vehicle = Examples/DemoCar_SensorLidarRSI
+Vehicle = ModifiedDemoCar_HSKProject_Prototype1.1
 Trailer =
 Tire.0 =
 Tire.1 =
