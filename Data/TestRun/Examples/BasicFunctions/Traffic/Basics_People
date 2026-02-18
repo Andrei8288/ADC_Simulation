@@ -1,0 +1,1215 @@
+#INFOFILE1.1 (UTF-8) - Do not remove this line!
+FileIdent = CarMaker-TestRun 14
+FileCreator = CarMaker Office 14.1.1
+FileClass.Update = 14.0
+FileClass.Edition = pro
+Description:
+	See how to use pedestrians. Also shows puddles, tar stripes (crack sealant), buildings and trees
+Vehicle = ModifiedDemoCar_HSKProject_Prototype1.2
+Trailer =
+Tire.0 =
+Tire.1 =
+Tire.2 =
+Tire.3 =
+Snapshot.TimeLimit =
+Snapshot.DistLimit =
+Road.FileIdent = IPGRoad 14.0
+Road.LibVersion = 14.1.1
+Road.Country = DEU DEU
+Road.nLinks = 1
+Road.nJunctions = 0
+Road.nObjects = 326
+Road.nRoutes = 2
+Road.RoadNetworkLength = 598.881010907554
+Road.BBox = -10 521.888021077515 -241.104520167851 15 -12 34.08
+Road.Route.0.Length = 598.881010907554
+Road.Route.1.Length = 598.881010907554
+Road.RST.Unit = kmh
+Road.RST = 50 100 -1 30 70 50 -1 -1
+Road.Movie = 0.2 1 0.02 25 25 0 0
+Road.Visualization.SamplingParams = 0.2 1 0.02
+Road.Visualization.RoadsideWidth = 25 25
+Road.Visualization.RoadsideSlope = 0 0
+Road.Visualization.MovieNX.RenderMask = 4095
+Road.PathMode = -1
+Road.Terrain.Param = 50 25 300 100 0.75 0
+Road.Link.0.ID = 1
+Road.Link.0.Node0 = 0 0 0 0
+Road.Link.0.Node1 = 501.271075200958 -228.991428859147 0 245
+Road.Link.0.RST = Countryroad
+Road.Link.0.RL.ID = 2
+Road.Link.0.Seg.0.ID = 3
+Road.Link.0.Seg.0.Type = Straight
+Road.Link.0.Seg.0.Param = 130 0 0 0 0 0 0 0
+Road.Link.0.Seg.1.ID = 4
+Road.Link.0.Seg.1.Type = TurnRight
+Road.Link.0.Seg.1.Param = 100 25 0 0 0 0 0 0
+Road.Link.0.Seg.2.ID = 5
+Road.Link.0.Seg.2.Type = Straight
+Road.Link.0.Seg.2.Param = 331 0 0 0 0 0 0 0
+Road.Link.0.Seg.3.ID = 6
+Road.Link.0.Seg.3.Type = TurnRight
+Road.Link.0.Seg.3.Param = 60 90 0 0 0 0 0 0
+Road.Link.0.LaneSection.0.ID = 7
+Road.Link.0.LaneSection.0.Start = 0
+Road.Link.0.LaneSection.0.LaneL.0.ID = 8
+Road.Link.0.LaneSection.0.LaneL.0 = 0 3 3 0 0 0 0
+Road.Link.0.LaneSection.0.LaneL.0.ARP = 336 337 338 339 340 341
+Road.Link.0.LaneSection.0.LaneL.0.Width:
+	422 -1 0 0 0 3 0 -999 -999
+Road.Link.0.LaneSection.0.LaneL.1.ID = 14
+Road.Link.0.LaneSection.0.LaneL.1 = 2 2 2 5 0 0 0
+Road.Link.0.LaneSection.0.LaneR.0.ID = 15
+Road.Link.0.LaneSection.0.LaneR.0 = 0 3 3 0 0 0 0
+Road.Link.0.LaneSection.0.LaneR.0.ARP = 342 343 344 345 346 347
+Road.Link.0.LaneSection.0.LaneR.0.Width:
+	427 -1 0 0 0 3 0 -999 -999
+Road.Link.0.LaneSection.0.LaneR.1.ID = 21
+Road.Link.0.LaneSection.0.LaneR.1 = 2 2 2 5 0 0 0
+Road.Link.0.LaneSection.1.ID = 22
+Road.Link.0.LaneSection.1.Start = 249
+Road.Link.0.LaneSection.1.LaneL.0.ID = 23
+Road.Link.0.LaneSection.1.LaneL.0 = 0 3 3 0 0 0 0
+Road.Link.0.LaneSection.1.LaneL.0.ARP = 348 349 350 351 352 353
+Road.Link.0.LaneSection.1.LaneL.1.ID = 24
+Road.Link.0.LaneSection.1.LaneL.1 = 0 0 0 13 0 0 0
+Road.Link.0.LaneSection.1.LaneL.1.ARP = 354 355 356 357 358 359
+Road.Link.0.LaneSection.1.LaneL.1.Width:
+	434 -1 1 0 0 5 0 -999 -999
+	435 -1 1 1 0 5 0 -999 -999
+Road.Link.0.LaneSection.1.LaneL.2.ID = 27
+Road.Link.0.LaneSection.1.LaneL.2 = 2 2 2 5 0 0 0
+Road.Link.0.LaneSection.1.LaneR.0.ID = 28
+Road.Link.0.LaneSection.1.LaneR.0 = 0 3 3 0 0 0 0
+Road.Link.0.LaneSection.1.LaneR.0.ARP = 360 361 362 363 364 365
+Road.Link.0.LaneSection.1.LaneR.1.ID = 29
+Road.Link.0.LaneSection.1.LaneR.1 = 0 0 0 13 0 0 0
+Road.Link.0.LaneSection.1.LaneR.1.ARP = 366 367 368 369 370 371
+Road.Link.0.LaneSection.1.LaneR.1.Width:
+	436 -1 1 0 0 5 0 -999 -999
+	437 -1 1 1 0 5 0 -999 -999
+Road.Link.0.LaneSection.1.LaneR.2.ID = 32
+Road.Link.0.LaneSection.1.LaneR.2 = 2 2 2 5 0 0 0
+Road.Link.0.LaneSection.2.ID = 33
+Road.Link.0.LaneSection.2.Start = 275
+Road.Link.0.LaneSection.2.LaneL.0.ID = 34
+Road.Link.0.LaneSection.2.LaneL.0 = 0 3 3 0 0 0 0
+Road.Link.0.LaneSection.2.LaneL.0.ARP = 372 373 374 375 376 377
+Road.Link.0.LaneSection.2.LaneL.1.ID = 35
+Road.Link.0.LaneSection.2.LaneL.1 = 2 2 2 5 0 0 0
+Road.Link.0.LaneSection.2.LaneR.0.ID = 36
+Road.Link.0.LaneSection.2.LaneR.0 = 0 3 3 0 0 0 0
+Road.Link.0.LaneSection.2.LaneR.0.ARP = 378 379 380 381 382 383
+Road.Link.0.LaneSection.2.LaneR.1.ID = 37
+Road.Link.0.LaneSection.2.LaneR.1 = 2 2 2 5 0 0 0
+Road.Link.0.LaneSection.3.ID = 38
+Road.Link.0.LaneSection.3.Start = 278
+Road.Link.0.LaneSection.3.LaneL.0.ID = 39
+Road.Link.0.LaneSection.3.LaneL.0 = 0 3 3 0 0 0 0
+Road.Link.0.LaneSection.3.LaneL.0.ARP = 384 385 386 387 388 389
+Road.Link.0.LaneSection.3.LaneL.1.ID = 40
+Road.Link.0.LaneSection.3.LaneL.1 = 0 0 0 13 0 0 0
+Road.Link.0.LaneSection.3.LaneL.1.ARP = 390 391 392 393 394 395
+Road.Link.0.LaneSection.3.LaneL.1.Width:
+	442 -1 1 0 0 5 0 -999 -999
+	443 -1 1 1 0 5 0 -999 -999
+Road.Link.0.LaneSection.3.LaneL.2.ID = 43
+Road.Link.0.LaneSection.3.LaneL.2 = 2 2 2 5 0 0 0
+Road.Link.0.LaneSection.3.LaneR.0.ID = 44
+Road.Link.0.LaneSection.3.LaneR.0 = 0 3 3 0 0 0 0
+Road.Link.0.LaneSection.3.LaneR.0.ARP = 396 397 398 399 400 401
+Road.Link.0.LaneSection.3.LaneR.1.ID = 45
+Road.Link.0.LaneSection.3.LaneR.1 = 0 0 0 13 0 0 0
+Road.Link.0.LaneSection.3.LaneR.1.ARP = 402 403 404 405 406 407
+Road.Link.0.LaneSection.3.LaneR.1.Width:
+	444 -1 1 0 0 5 0 -999 -999
+	445 -1 1 1 0 5 0 -999 -999
+Road.Link.0.LaneSection.3.LaneR.2.ID = 48
+Road.Link.0.LaneSection.3.LaneR.2 = 2 2 2 5 0 0 0
+Road.Link.0.LaneSection.4.ID = 49
+Road.Link.0.LaneSection.4.Start = 304
+Road.Link.0.LaneSection.4.LaneL.0.ID = 50
+Road.Link.0.LaneSection.4.LaneL.0 = 0 3 3 0 0 0 0
+Road.Link.0.LaneSection.4.LaneL.0.ARP = 408 409 410 411 412 413
+Road.Link.0.LaneSection.4.LaneL.1.ID = 51
+Road.Link.0.LaneSection.4.LaneL.1 = 2 2 2 5 0 0 0
+Road.Link.0.LaneSection.4.LaneR.0.ID = 52
+Road.Link.0.LaneSection.4.LaneR.0 = 0 3 3 0 0 0 0
+Road.Link.0.LaneSection.4.LaneR.0.ARP = 414 415 416 417 418 419
+Road.Link.0.LaneSection.4.LaneR.1.ID = 53
+Road.Link.0.LaneSection.4.LaneR.1 = 2 2 2 5 0 0 0
+Road.LanePath.0 = 0 8 2 10 0.1 0.1 -1 -1
+Road.LanePath.1 = 237 15 2 10 0.1 0.1 -1 -1
+Road.LanePath.2 = 238 23 2 10 0.1 0.1 -1 -1
+Road.LanePath.3 = 239 24 2 10 0.1 0.1 -1 -1
+Road.LanePath.4 = 240 28 2 10 0.1 0.1 -1 -1
+Road.LanePath.5 = 241 29 2 10 0.1 0.1 -1 -1
+Road.LanePath.6 = 242 34 2 10 0.1 0.1 -1 -1
+Road.LanePath.7 = 243 36 2 10 0.1 0.1 -1 -1
+Road.LanePath.8 = 244 39 2 10 0.1 0.1 -1 -1
+Road.LanePath.9 = 245 40 2 10 0.1 0.1 -1 -1
+Road.LanePath.10 = 246 44 2 10 0.1 0.1 -1 -1
+Road.LanePath.11 = 247 45 2 10 0.1 0.1 -1 -1
+Road.LanePath.12 = 248 50 2 10 0.1 0.1 -1 -1
+Road.LanePath.13 = 249 52 2 10 0.1 0.1 -1 -1
+Road.CustomPath.0 = 11 1 -1 -1 0
+Road.CustomPath.0.RL.ID = 12
+Road.CustomPath.0.Seg.0.ID = 13
+Road.CustomPath.0.Seg.0.Type = PointList
+Road.CustomPath.0.Seg.0.Param = 0 0 0 0 0 0 0 0
+Road.CustomPath.0.Seg.0.Curve.ID = 16
+Road.CustomPath.0.Seg.0.Curve.Points:
+	17 1 0 0 309.894 0 1.567 1 -999 -999
+	18 1 0 0 309.714 0 -2.364 0 -999 -999
+	19 1 0 0 309.849 0 -0.375 -1 -999 -999
+	20 1 0 0 310.055 0 -0.637 -1 -999 -999
+	25 1 0 0 311.503 0 -0.939 -1 -999 -999
+	26 1 0 0 315.685 0 -0.891 -1 -999 -999
+	56 1 302.036 -74.024 318.486 0 -0.95 -1 -999 -999
+	30 1 0 0 324.424 0 -0.776 -1 -999 -999
+	57 1 309.052 -77.35 326.318 0 -0.855 -1 -999 -999
+	31 1 0 0 336.755 0 -0.691 -1 -999 -999
+Road.CustomPath.0.WidthL.ID = 41
+Road.CustomPath.0.WidthL.Param = 0
+Road.CustomPath.0.WidthL.Points:
+	42 11 0 0 0.661 -999 -999 -999 0
+	46 11 0 1 0.661 -999 -999 -999 0
+Road.CustomPath.0.WidthR.ID = 47
+Road.CustomPath.0.WidthR.Param = 0
+Road.CustomPath.0.WidthR.Points:
+	54 11 0 0 0.664 -999 -999 -999 0
+	55 11 0 1 0.664 -999 -999 -999 0
+Route.0.ID = 235
+Route.0.Name = Route_0
+Route.0.DrvPath.ID = 250
+Route.0.DrvPath:
+	237
+	240
+	243
+	246
+	249
+Route.1.ID = 236
+Route.1.Name = Route_1
+Route.1.DrvPath.ID = 251
+Route.1.DrvPath:
+	248
+	244
+	242
+	238
+	0
+Road.RL.2.GuidePost.0.ID = 155 2
+Road.RL.2.GuidePost.0 = 40 0 200 0 0.25 1 25
+Road.RL.2.GuidePost.1.ID = 156 2
+Road.RL.2.GuidePost.1 = 40 0 200 0 -0.25 -1 25
+Road.RL.2.GeoObject.0.ID = 157 2
+Road.RL.2.GeoObject.0 = 251.133231299858 0 301.133231299858 0 4.5 -1 41 0 0 0 -90 1 1 1 0 3D/Vehicles/Renault_Megane_2016.mobj
+Road.RL.2.GeoObject.0.SensorBBox = 1 0 4.37 -1.04 1.04 -0.02 1.44
+Road.RL.2.GeoObject.1.ID = 158 2
+Road.RL.2.GeoObject.1 = 251.133231299858 0 301.133231299858 0 -4.5 1 41 0 0 0 90 1 1 1 0 3D/Vehicles/BMW_5_2017.mobj
+Road.RL.2.GeoObject.1.SensorBBox = 1 0 4.94 -1.06 1.06 -0.02 1.48
+Road.RL.2.GeoObject.2.ID = 159 2
+Road.RL.2.GeoObject.2 = 251.633231299858 0 266.633231299858 0 2 1 11 0 0 0 0 1 1 1 0 3D/Vegetation/Hedge_01.mobj
+Road.RL.2.GeoObject.2.SensorBBox = 1 -0.31 10.62 -1.02 1.02 -0.04 1.64
+Road.RL.2.GeoObject.3.ID = 160 2
+Road.RL.2.GeoObject.3 = 251.633231299858 0 266.633231299858 0 -2 -1 11 0 0 0 0 1 1 1 0 3D/Vegetation/Hedge_01.mobj
+Road.RL.2.GeoObject.3.SensorBBox = 1 -0.31 10.62 -1.02 1.02 -0.04 1.64
+Road.RL.2.GeoObject.4.ID = 161 2
+Road.RL.2.GeoObject.4 = 257.133231299858 0 257.133231299858 0 -5 1 41 0 0 0 90 1 1 1 0 3D/Vehicles/Ford_Transit_2014.mobj
+Road.RL.2.GeoObject.4.SensorBBox = 1 0 5.98 -1.24 1.24 -0.01 2.71
+Road.RL.2.GeoObject.5.ID = 162 2
+Road.RL.2.GeoObject.5 = 257.133231299858 0 307.133231299858 0 4.65 -1 29 0 0 0 -90 1 1 1 0 3D/Vehicles/Lexus_NX300h_2015.mobj
+Road.RL.2.GeoObject.5.SensorBBox = 1 0 4.64 -1.07 1.07 -0.02 1.64
+Road.RL.2.GeoObject.6.ID = 163 2
+Road.RL.2.GeoObject.6 = 259.633231299858 0 259.633231299858 0 -20 -1 40 0 0 0 0 1 1 1 0 3D/Buildings/Office_06.mobj
+Road.RL.2.GeoObject.6.SensorBBox = 1 0 41.17 -11.8 12.3 -2 18.94
+Road.RL.2.GeoObject.7.ID = 164 2
+Road.RL.2.GeoObject.7 = 260.133231299858 0 300.133231299858 0 -4.8 1 23 0 0 0 90 1 1 1 0 3D/Vehicles/Honda_Pilot_2016.mobj
+Road.RL.2.GeoObject.7.SensorBBox = 1 0 4.95 -1.16 1.16 -0.02 1.82
+Road.RL.2.GeoObject.8.ID = 165 2
+Road.RL.2.GeoObject.8 = 264.633231299858 0 304.633231299858 0 17 1 25 0 0 0 -90 1 1 1 0 3D/Buildings/FamilyHouse_03.mobj
+Road.RL.2.GeoObject.8.SensorBBox = 1 0 13 -5.91 5.91 0 9.15
+Road.RL.2.GeoObject.9.ID = 166 2
+Road.RL.2.GeoObject.9 = 276.633231299858 0 276.633231299858 0 2 1 50 0 0 0 0 0.5 0.5 0.5 0 3D/Vegetation/Tree_01.mobj
+Road.RL.2.GeoObject.9.SensorBBox = 1 -5.865 5.08 -4.92 5.755 0 11.54
+Road.RL.2.GeoObject.10.ID = 167 2
+Road.RL.2.GeoObject.10 = 276.633231299858 0 276.633231299858 0 -2 -1 50 0 0 0 0 0.5 0.5 0.5 0 3D/Vegetation/Tree_01.mobj
+Road.RL.2.GeoObject.10.SensorBBox = 1 -5.865 5.08 -4.92 5.755 0 11.54
+Road.RL.2.GeoObject.11.ID = 168 2
+Road.RL.2.GeoObject.11 = 280.633231299858 0 295.633231299858 0 2 1 11 0 0 0 0 1 1 1 0 3D/Vegetation/Hedge_01.mobj
+Road.RL.2.GeoObject.11.SensorBBox = 1 -0.31 10.62 -1.02 1.02 -0.04 1.64
+Road.RL.2.GeoObject.12.ID = 169 2
+Road.RL.2.GeoObject.12 = 280.633231299858 0 295.633231299858 0 -2 -1 11 0 0 0 0 1 1 1 0 3D/Vegetation/Hedge_01.mobj
+Road.RL.2.GeoObject.12.SensorBBox = 1 -0.31 10.62 -1.02 1.02 -0.04 1.64
+Road.RL.2.GeoObject.13.ID = 170 2
+Road.RL.2.GeoObject.13 = 305.633231299858 0 305.633231299858 0 -4 -1 50 0 0 0 0 1 1 1 0 3D/Vegetation/Tree_01.mobj
+Road.RL.2.GeoObject.13.SensorBBox = 1 -11.73 10.16 -9.84 11.52 0 23.08
+Road.RL.2.GeoObject.14.ID = 171 2
+Road.RL.2.GeoObject.14 = 306.633231299858 0 346.633231299858 0 2.5 1 12 0 0 0 0 1 1 1 0 3D/Vegetation/Hedge_01.mobj
+Road.RL.2.GeoObject.14.SensorBBox = 1 -0.31 10.62 -1.02 1.02 -0.04 1.64
+Road.RL.2.GeoObject.15.ID = 172 2
+Road.RL.2.GeoObject.15 = 306.633231299858 0 346.633231299858 0 -2.5 -1 12 0 0 0 0 1 1 1 0 3D/Vegetation/Hedge_01.mobj
+Road.RL.2.GeoObject.15.SensorBBox = 1 -0.31 10.62 -1.02 1.02 -0.04 1.64
+Road.RL.2.GeoObject.16.ID = 173 2
+Road.RL.2.GeoObject.16 = 314.633231299858 0 339.633231299858 0 8 1 10 0 0 0 0 0.75 0.75 0.75 0 3D/Vegetation/Tree_02.mobj
+Road.RL.2.GeoObject.16.SensorBBox = 1 -3.315 3.8475 -3.885 3.6825 0 15.6
+Road.RL.2.GeoObject.17.ID = 174 2
+Road.RL.2.GeoObject.17 = 324.633231299858 0 324.633231299858 0 -17 -1 25 0 0 0 90 1 1 1 0 3D/Buildings/FamilyHouse_03.mobj
+Road.RL.2.GeoObject.17.SensorBBox = 1 0 13 -5.91 5.91 0 9.15
+Road.RL.2.GeoObject.18.ID = 175 2
+Road.RL.2.GeoObject.18 = 329.633231299858 0 354.633231299858 0 5 1 15 0 0 0 0 1 1 1 0 3D/StreetFurniture/PowerDistributionBox.mobj
+Road.RL.2.GeoObject.18.SensorBBox = 1 0 4.16 -1.23 1.23 0 2.54
+Road.RL.2.RoadPainting.0.ID = 176 2
+Road.RL.2.RoadPainting.0 = 279.633231299858 0 -1 0 8 2 0
+Road.RL.2.RoadPainting.0.Material.0 = Textures/Ground/Tar.mtex 0 0 0 0 0 0 1 1 0 0 0
+Road.RL.2.RoadPainting.1.ID = 177 2
+Road.RL.2.RoadPainting.1 = 302.633231299858 0 1 0 10 2 0
+Road.RL.2.RoadPainting.1.Material.0 = Textures/Ground/Tar.mtex 0 0 0 0 0 0 1 1 0 0 0
+Road.RL.2.RoadPainting.2.ID = 178 2
+Road.RL.2.RoadPainting.2 = 312.633231299858 0 1.25 0 5 1.25 0
+Road.RL.2.RoadPainting.2.Material.0 = Textures/Ground/Puddle_02.mtex 0 0 0 0 0 0 1 1 0 0 0
+Road.RL.2.TreeStrip.0.ID = 179 2
+Road.RL.2.TreeStrip.0 = 40 0 190 0 1 1 10 25 1 1 0.1 0.1
+Road.RL.2.TreeStrip.1.ID = 180 2
+Road.RL.2.TreeStrip.1 = 40 0 190 0 -1 -1 10 25 1 1 0.1 0.1
+Road.RL.2.TreeStrip.2.ID = 181 2
+Road.RL.2.TreeStrip.2 = 175.633231299858 0 250.633231299858 0 2 1 10 5 1 1 0.1 0.1
+Road.RL.2.TreeStrip.3.ID = 182 2
+Road.RL.2.TreeStrip.3 = 175.633231299858 0 250.633231299858 0 -2 -1 10 5 1 1 0.1 0.1
+Road.RL.2.RoadMarking.0.ID = 183 2
+Road.RL.2.RoadMarking.0 = 7 0 477.5 0 0.1 0 0.12 0 2 0 0 3 6 0 1 4
+Road.RL.2.RoadMarking.1.ID = 184 2
+Road.RL.2.RoadMarking.1 = 10 0 480.5 0 -0.1 1 0.12 0 1 0 0 0 0 0 1 4
+Road.RL.2.RoadMarking.2.ID = 185 2
+Road.RL.2.RoadMarking.2 = 10 0 480.5 0 0.1 -1 0.12 0 1 0 0 0 0 0 1 4
+Road.RL.2.RoadMarking.3.ID = 186 2
+Road.RL.2.RoadMarking.3 = 249.633231299858 0 274.633231299858 0 3 0 0.2 0 1 0 0 0 0 0 1 4
+Road.RL.2.RoadMarking.3.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.4.ID = 187 2
+Road.RL.2.RoadMarking.4 = 249.633231299858 0 274.633231299858 0 -3 0 0.2 0 1 0 0 0 0 0 1 4
+Road.RL.2.RoadMarking.4.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.5.ID = 188 2
+Road.RL.2.RoadMarking.5 = 252.633231299858 0 252.633231299858 0 0.25 -1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.5.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.5.PointList:
+	0 0
+	0 4.5
+Road.RL.2.RoadMarking.6.ID = 189 2
+Road.RL.2.RoadMarking.6 = 252.633231299858 0 252.633231299858 0 -0.25 1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.6.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.6.PointList:
+	0 0
+	0 -4.5
+Road.RL.2.RoadMarking.7.ID = 190 2
+Road.RL.2.RoadMarking.7 = 255.633231299858 0 255.633231299858 0 0.25 -1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.7.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.7.PointList:
+	0 0
+	0 4.5
+Road.RL.2.RoadMarking.8.ID = 191 2
+Road.RL.2.RoadMarking.8 = 255.633231299858 0 265.633231299858 0 -0.25 1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.8.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.8.PointList:
+	0 0
+	0 -4.5
+Road.RL.2.RoadMarking.9.ID = 192 2
+Road.RL.2.RoadMarking.9 = 258.633231299858 0 258.633231299858 0 0.25 -1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.9.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.9.PointList:
+	0 0
+	0 4.5
+Road.RL.2.RoadMarking.10.ID = 193 2
+Road.RL.2.RoadMarking.10 = 258.633231299858 0 268.633231299858 0 -0.25 1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.10.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.10.PointList:
+	0 0
+	0 -4.5
+Road.RL.2.RoadMarking.11.ID = 194 2
+Road.RL.2.RoadMarking.11 = 261.633231299858 0 261.633231299858 0 0.25 -1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.11.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.11.PointList:
+	0 0
+	0 4.5
+Road.RL.2.RoadMarking.12.ID = 195 2
+Road.RL.2.RoadMarking.12 = 261.633231299858 0 271.633231299858 0 -0.25 1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.12.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.12.PointList:
+	0 0
+	0 -4.5
+Road.RL.2.RoadMarking.13.ID = 196 2
+Road.RL.2.RoadMarking.13 = 264.633231299858 0 264.633231299858 0 0.25 -1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.13.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.13.PointList:
+	0 0
+	0 4.5
+Road.RL.2.RoadMarking.14.ID = 197 2
+Road.RL.2.RoadMarking.14 = 264.633231299858 0 274.633231299858 0 -0.25 1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.14.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.14.PointList:
+	0 0
+	0 -4.5
+Road.RL.2.RoadMarking.15.ID = 198 2
+Road.RL.2.RoadMarking.15 = 267.633231299858 0 267.633231299858 0 0.25 -1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.15.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.15.PointList:
+	0 0
+	0 4.5
+Road.RL.2.RoadMarking.16.ID = 199 2
+Road.RL.2.RoadMarking.16 = 267.633231299858 0 277.633231299858 0 -0.25 1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.16.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.16.PointList:
+	0 0
+	0 -4.5
+Road.RL.2.RoadMarking.17.ID = 200 2
+Road.RL.2.RoadMarking.17 = 270.633231299858 0 270.633231299858 0 0.25 -1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.17.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.17.PointList:
+	0 0
+	0 4.5
+Road.RL.2.RoadMarking.18.ID = 201 2
+Road.RL.2.RoadMarking.18 = 270.633231299858 0 280.633231299858 0 -0.25 1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.18.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.18.PointList:
+	0 0
+	0 -4.5
+Road.RL.2.RoadMarking.19.ID = 202 2
+Road.RL.2.RoadMarking.19 = 278.633231299858 0 303.633231299858 0 3 0 0.2 0 1 0 0 0 0 0 1 4
+Road.RL.2.RoadMarking.19.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.20.ID = 203 2
+Road.RL.2.RoadMarking.20 = 278.633231299858 0 303.633231299858 0 -3 0 0.2 0 1 0 0 0 0 0 1 4
+Road.RL.2.RoadMarking.20.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.21.ID = 204 2
+Road.RL.2.RoadMarking.21 = 281.633231299858 0 281.633231299858 0 0.25 -1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.21.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.21.PointList:
+	0 0
+	0 4.5
+Road.RL.2.RoadMarking.22.ID = 205 2
+Road.RL.2.RoadMarking.22 = 281.633231299858 0 281.633231299858 0 -0.25 1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.22.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.22.PointList:
+	0 0
+	0 -4.5
+Road.RL.2.RoadMarking.23.ID = 206 2
+Road.RL.2.RoadMarking.23 = 284.633231299858 0 284.633231299858 0 0.25 -1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.23.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.23.PointList:
+	0 0
+	0 4.5
+Road.RL.2.RoadMarking.24.ID = 207 2
+Road.RL.2.RoadMarking.24 = 284.633231299858 0 294.633231299858 0 -0.25 1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.24.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.24.PointList:
+	0 0
+	0 -4.5
+Road.RL.2.RoadMarking.25.ID = 208 2
+Road.RL.2.RoadMarking.25 = 287.633231299858 0 287.633231299858 0 0.25 -1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.25.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.25.PointList:
+	0 0
+	0 4.5
+Road.RL.2.RoadMarking.26.ID = 209 2
+Road.RL.2.RoadMarking.26 = 287.633231299858 0 297.633231299858 0 -0.25 1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.26.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.26.PointList:
+	0 0
+	0 -4.5
+Road.RL.2.RoadMarking.27.ID = 210 2
+Road.RL.2.RoadMarking.27 = 290.633231299858 0 290.633231299858 0 0.25 -1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.27.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.27.PointList:
+	0 0
+	0 4.5
+Road.RL.2.RoadMarking.28.ID = 211 2
+Road.RL.2.RoadMarking.28 = 290.633231299858 0 300.633231299858 0 -0.25 1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.28.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.28.PointList:
+	0 0
+	0 -4.5
+Road.RL.2.RoadMarking.29.ID = 212 2
+Road.RL.2.RoadMarking.29 = 293.633231299858 0 293.633231299858 0 0.25 -1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.29.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.29.PointList:
+	0 0
+	0 4.5
+Road.RL.2.RoadMarking.30.ID = 213 2
+Road.RL.2.RoadMarking.30 = 293.633231299858 0 303.633231299858 0 -0.25 1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.30.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.30.PointList:
+	0 0
+	0 -4.5
+Road.RL.2.RoadMarking.31.ID = 214 2
+Road.RL.2.RoadMarking.31 = 296.633231299858 0 296.633231299858 0 0.25 -1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.31.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.31.PointList:
+	0 0
+	0 4.5
+Road.RL.2.RoadMarking.32.ID = 215 2
+Road.RL.2.RoadMarking.32 = 296.633231299858 0 306.633231299858 0 -0.25 1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.32.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.32.PointList:
+	0 0
+	0 -4.5
+Road.RL.2.RoadMarking.33.ID = 216 2
+Road.RL.2.RoadMarking.33 = 299.633231299858 0 299.633231299858 0 0.25 -1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.33.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.33.PointList:
+	0 0
+	0 4.5
+Road.RL.2.RoadMarking.34.ID = 217 2
+Road.RL.2.RoadMarking.34 = 299.633231299858 0 309.633231299858 0 -0.25 1 0.2 0 1 1 0 0 0 0 1 4
+Road.RL.2.RoadMarking.34.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.34.PointList:
+	0 0
+	0 -4.5
+Road.RL.2.RoadMarking.35.ID = 218 2
+Road.RL.2.RoadMarking.35 = 309.633231299858 0 309.633231299858 0 -2.5 0 2.5 0 2 1 0 0.3 0.3 0 1 4
+Road.RL.2.RoadMarking.35.Material.0 = white 0 0 0 0 0 0 0 0 0 0 0
+Road.RL.2.RoadMarking.35.PointList:
+	0 0
+	0 5.3
+Road.RL.2.TrafficBarrier.0.ID = 219 2
+Road.RL.2.TrafficBarrier.0 = 80 0 180 0 1 1 0.205 0.6 1 0 5 0 1 0 2 0 0
+Road.RL.2.TrafficBarrier.0.Material.0 = Textures/Infrastructure/GuardRail_01.jpg 0 0 0 0 0 0 4 1 0 0 0
+Road.RL.2.TrafficBarrier.1.ID = 220 2
+Road.RL.2.TrafficBarrier.1 = 80 0 180 0 -1 -1 0.205 0.6 1 0 5 0 1 0 2 0 0
+Road.RL.2.TrafficBarrier.1.Material.0 = Textures/Infrastructure/GuardRail_01.jpg 0 0 0 0 0 0 4 1 0 0 0
+Road.RL.2.Mount.0.ID = 221 2
+Road.RL.2.Mount.0 = 188.633231299858 0 -2 -1 1 1 0 0 0 0 2.775
+Road.RL.2.Mount.0.0.ID = 222
+Road.RL.2.Mount.0.0 = 0 2.5 0 0 0 0 0 98 1 1 SpeedLimit L "" 50 0 0 - - "" 0 0 0 - - "" 0 0 0
+Road.RL.2.Mount.0.0.Size = 0.75 0.75
+Road.RL.2.Mount.1.ID = 223 2
+Road.RL.2.Mount.1 = 198.633231299858 0 -2 -1 1 3 0 0 0 0 1.70000001192093
+Road.RL.2.Mount.1.0.ID = 224
+Road.RL.2.Mount.1.0 = 0 1.5 0 0 0 0 0 98 1 1 LivingStreet2S Default "" 0 0 0 - - "" 0 0 0 - - "" 0 0 0
+Road.RL.2.Mount.1.0.Size = 0.600000023841858 0.899999976158142
+Road.RL.2.Mount.2.ID = 225 2
+Road.RL.2.Mount.2 = 198.633231299858 0 2 1 1 3 0 0 0 0 1.70000001192093
+Road.RL.2.Mount.2.0.ID = 226
+Road.RL.2.Mount.2.0 = 0 1.5 0 0 0 0 0 98 1 1 LivingStreet2S Default "" 0 0 0 - - "" 0 0 0 - - "" 0 0 0
+Road.RL.2.Mount.2.0.Size = 0.600000023841858 0.899999976158142
+Road.RL.2.Mount.3.ID = 227 2
+Road.RL.2.Mount.3 = 239.633231299858 0 -0.5 -1 1 1 0 0 0 0 2.9644999986887
+Road.RL.2.Mount.3.0.ID = 228
+Road.RL.2.Mount.3.0 = 0 2.5 0 0 0 0 0 98 1 1 WarningPedestrianCrossing Default "" 0 0 0 After Default "" 100 0 0 - - "" 0 0 0
+Road.RL.2.Mount.3.0.Size = 1.1289999973774 0.899999976158142
+Road.RL.2.Mount.4.ID = 229 2
+Road.RL.2.Mount.4 = 275.633231299858 0 -0.5 -1 1 1 0 0 0 0 2.9644999986887
+Road.RL.2.Mount.4.0.ID = 230
+Road.RL.2.Mount.4.0 = 0 2.5 0 0 0 0 0 98 1 1 WarningPedestrianCrossing Default "" 0 0 0 After Default "" 50 0 0 - - "" 0 0 0
+Road.RL.2.Mount.4.0.Size = 1.1289999973774 0.899999976158142
+Road.RL.2.Mount.5.ID = 231 2
+Road.RL.2.Mount.5 = 307.633231299858 0 -0.5 -1 1 1 0 0 0 0 2.70000001192093
+Road.RL.2.Mount.5.0.ID = 232
+Road.RL.2.Mount.5.0 = 0 2.5 0 0 0 0 0 98 1 1 PedestrianCrossing Default "" 0 0 0 - - "" 0 0 0 - - "" 0 0 0
+Road.RL.2.Mount.5.0.Size = 0.600000023841858 0.600000023841858
+Road.RL.2.Mount.6.ID = 233 2
+Road.RL.2.Mount.6 = 317.633231299858 0 0.5 1 1 1 0 0 0 0 2.70000001192093
+Road.RL.2.Mount.6.0.ID = 234
+Road.RL.2.Mount.6.0 = 0 2.5 0 0 0 0 0 98 -1 1 PedestrianCrossing Default "" 0 0 0 - - "" 0 0 0 - - "" 0 0 0
+Road.RL.2.Mount.6.0.Size = 0.600000023841858 0.600000023841858
+Road.RL.2.Marker.0.ID = 154 2
+Road.RL.2.Marker.0.Type = DrvSpeed
+Road.RL.2.Marker.0.Param = 173.633231299858 0 1 50 kmh
+Road.RL.2.Marker.1.ID = 10 249
+Road.RL.2.Marker.1.Type = DrvStop
+Road.RL.2.Marker.1.Param = 291.392 1 1 -1 3 3.5
+Road.RL.2.Marker.2.ID = 9 248
+Road.RL.2.Marker.2.Type = DrvStop
+Road.RL.2.Marker.2.Param = 7.805 1 -1 -1 3 3.5
+Road.RL.2.Marker.3.ID = 505 2
+Road.RL.2.Marker.3.Type = DrvSpeed
+Road.RL.2.Marker.3.Param = 0 1 1 -1 kmh
+Road.RL.2.Bump.0.ID = 151 2
+Road.RL.2.Bump.0.Type = LatProfileRSL
+Road.RL.2.Bump.0.Param = 203.633231299858 0 470.633231299858 0 0 1 0 0 2 0 2 0
+Road.RL.2.Bump.0.Material.0 = Textures/Ground/Roadside_Sidewalk.png 0 0 0 0 0 0 1 0 0 0 0
+Road.RL.2.Bump.0.Profile:
+	0.3 -0.02
+	0.1 0.03
+	0.1 0.03
+	1.1 0.04
+	0 0
+Road.RL.2.Bump.1.ID = 152 2
+Road.RL.2.Bump.1.Type = LatProfileRSR
+Road.RL.2.Bump.1.Param = 203.633231299858 0 470.633231299858 0 0 -1 1 0 2 0 2 0
+Road.RL.2.Bump.1.Material.0 = Textures/Ground/Roadside_Sidewalk.png 0 0 0 0 0 0 1 0 0 0 0
+Road.RL.2.Bump.1.Profile:
+	0.3 -0.02
+	0.1 0.03
+	0.1 0.03
+	1.1 0.04
+	0 0
+Road.RL.2.Bump.2.ID = 153 2
+Road.RL.2.Bump.2.Type = Cone
+Road.RL.2.Bump.2.Param = 285.633231299858 0 -0.5 0 1 0 0 0.02 0.5 0.5 0.45 0.45
+Road.RL.2.Bump.2.Material.0 = Textures/Ground/Manhole_01.png 0 0 0 0 0 0 0 0 0 0 0
+Road.MaxUsedObjId = 505
+Vehicle.DriverTemplate.FName = TestRun
+Vehicle.KnowledgeTemplate.Name =
+Vehicle.UserDriver.Long.FName =
+Vehicle.Routing.Type = Route
+Vehicle.Routing.ObjId = 235
+Vehicle.StartPos.Type = Route
+Vehicle.StartPos.ObjId = 235
+Vehicle.StartPos = 150.00 0
+Vehicle.StartPos.Orientation.Type = Relative
+Vehicle.StartPos.Orientation = 0
+DrivMan.nMan = 1
+DrivMan.Man.Start.Velocity = 0
+DrivMan.Man.Start.GearNo = 0
+DrivMan.Man.Start.SteerAng = 0
+DrivMan.Man.Start.LaneOffset = 0
+DrivMan.Man.Start.OperatorActive = 1
+DrivMan.Man.Start.OperatorState = drive
+DrivMan.VhclOperator.Kind = IPGOperator 1
+DrivMan.SelectorCtrlMapping.Kind =
+DrivMan.Man.0.nLongSteps = 1
+DrivMan.Man.0.nLatSteps = 1
+DrivMan.Man.0.CombinedSteps = 1
+DrivMan.Man.0.MaxExec = 1
+DrivMan.Man.0.ConsiderDomain = own
+DrivMan.Man.0.Transition.Interrupt = end
+DrivMan.Man.0.Transition.EndCond = end
+DrivMan.Man.0.Transition.SimultanStart = end
+DrivMan.Man.0.LongStep.0.Info = Drive behind bicycle
+DrivMan.Man.0.LongStep.0.TimeLimit = 40
+DrivMan.Man.0.LongStep.0.Dyn = Driver 1 0
+DrivMan.Man.0.LatStep.0.Info = Drive behind bicycle
+DrivMan.Man.0.LatStep.0.TimeLimit = 40
+DrivMan.Man.0.LatStep.0.Dyn = Driver 0
+DrivMan.SpeedUnit = kmh
+Env.StartTime.Year = 2014
+Env.StartTime.Month = 1
+Env.StartTime.Day = 1
+Env.StartTime.Hour = 12
+Env.StartTime.Min = 0
+Env.StartTime.Sec = 0
+Env.StartTime.DeltaUTC = 0.0
+Env.GNav.Active = 0
+Env.Temperature = 20.0
+Env.AirDensity = 1.205
+Env.AirPressure = 1.013
+Env.AirHumidity = 60
+Env.SolarRadiation = 400.0
+Env.Sun.Position = angleDefinition
+Env.Sun.Azimuth = 45.0
+Env.Sun.Elevation = 45.0
+Env.Cloud.Kind = simple
+Env.Cloud.Height = 800
+Env.Cloud.Intensity = 0.1
+Env.Cloud.Velocity = 15
+Env.Cloud.Angle = 0
+Env.FogActive = 0
+Env.VisRangeInFog = 10000
+Env.FogUseSkyColor = 0
+Env.FogColor = 0.5 0.5 0.5
+Env.Precipitation.Type = None
+Env.Wind.Kind = none
+Env.Wind.Velocity = 0.0
+Env.Wind.Angle = 0.0
+Env.Kind = Generic
+Env.Temp.Offset_Elev = -0.0065
+Env.Temp.Offset_sRoad.Amplify = 1.0
+Env.Temp.Offset_sRoad.On = 0
+Env.Temp.Offset_Time.Amplify = 1.0
+Env.Temp.Offset_Time.On = 1
+Env.Temp.Offset_Time:
+	0.0 -2.0
+	3.0 -2.5
+	6.0 -2.7
+	7.5 -2.7
+	9.0 -2.5
+	10.0 -2.3
+	11.0 -1.6
+	12.0 0.0
+	13.0 1.4
+	14.0 2.1
+	15.5 2.5
+	17.0 2.2
+	18.0 1.7
+	19.0 1.1
+	20.0 0.2
+	21.0 -0.6
+	22.0 -1.1
+	23.0 -1.6
+	24.0 -2.0
+Env.Settings.Commands:
+Env.nEvent = 0
+Driver.Info = Example driver template
+Driver.Mode = std
+Driver.MultiStep = 1
+Driver.Course.LapDriving = 1
+Driver.Course.CornerCutCoef = 0.5
+Driver.Course.ApexShiftCoef = 0.0
+Driver.Course.CornerRoundCoef = 0.0
+Driver.Course.ShapeCoef = 1.0
+Driver.Course.PylonShiftFdCoef = 0.1
+Driver.Course.PylonShiftBkCoef = 0.1
+Driver.Acc.GGExp:
+	50 1.0 1.0
+Driver.Acc.axMax = 3.0
+Driver.Acc.axMin = -4.0
+Driver.Acc.ayMax = 4.0
+Driver.Acc.UseVelDepend = 0
+Driver.Acc.Factor.Accel = 1.0
+Driver.Acc.Factor.Decel = 1.0
+Driver.Acc.Factor.Lateral = 0.95
+Driver.Vel.CruisingSpeed = 150
+Driver.Vel.dtMinAccelDecel = 4
+Driver.Vel.Random.Amp = 0.0
+Driver.Vel.Random.Freq = 1.0
+Driver.Vel.LatInclFromRoad = 1
+Driver.Vel.MinimumSpeed = 1.0
+Driver.Long.Active = 1
+Driver.Long.TractionControl = 1
+Driver.Long.dtAccBrake = 0.5
+Driver.Long.dtAccBrakeKind = 0
+Driver.Long.DevMax = 0.0
+Driver.Long.tReact = 0.0
+Driver.Long.SmoothCoef = 0.0
+Driver.Long.SmoothThrottleLimit = 1.0
+Driver.Long.AccuracyCoef = 1
+Driver.Long.Rally.BrakeSlipCoef =
+Driver.Long.Rally.SideSlipCoef =
+Driver.Long.Rally.Active = 0
+Driver.Long.DriveCycle.Coef = 0
+Driver.Long.DriveCycle.Tol = 0
+Driver.Long.DragTorqueBraking = 0
+Driver.Long.ThrottleVelRelease = 10.0
+Driver.Long.ThrottleVelPush = 10.0
+Driver.Long.BrakeVelRelease = 10.0
+Driver.Long.BrakeVelPush = 10.0
+Driver.Long.ActuatorAccMax = 1000.0
+Driver.Long.ThrottleAmp = 1.0
+Driver.Long.BrakeAmp = 1.0
+Driver.Long.ClutchAmp = 1.0
+Driver.Long.dtSwitchGear = 0.0
+Driver.Long.Road3DRedCoef = 0.0
+Driver.Lat.Active = 1
+Driver.Lat.RiderRollType = 3
+Driver.Lat.RiderRollAmplify = 1.0
+Driver.Lat.DevMax = 0.0
+Driver.Lat.tReact = 0.0
+Driver.Lat.DevProReact =
+Driver.Lat.tDwell =
+Driver.Lat.StAHandOverHand =
+Driver.Lat.tHandOverHand =
+Driver.Lat.AccuracyCoef = 1.0
+Driver.Lat.StTorqueRequestSensitivity =
+Driver.Lat.StTorqueRequestCompCoef =
+Driver.Lat.StWhlAngleMax = 630
+Driver.Lat.StWhlAngleVelMax = 500
+Driver.Lat.StWhlAngleAccMax = 3000
+Driver.Lat.StWhlTorqueMax = 20.0
+Driver.Lat.StWhlTorqueVelMax = 1000.0
+Driver.Lat.SteeringAmp = 1.0
+Driver.DecShift.UseBrakePark = 0
+Driver.DecShift.tSwitchGear = 1.0
+Driver.DecShift.AsymClutch = 0.0
+Driver.DecShift.AsymClutchDown = 0.0
+Driver.DecShift.AsymShift = 0.0
+Driver.DecShift.tSSNeutralGear =
+Driver.DecShift.nEngine.Limits:
+	1500 4000
+Driver.DecShift.nEngine.Shift:
+	2000 3000
+Driver.Consider.SpeedLimit = 1
+Driver.Consider.StopMarker = 1
+Driver.Consider.TrfLight = 1
+Driver.Consider.Traffic = 1
+Driver.Traffic.Overtake = 0
+Driver.Traffic.TimeGapMin = 1.8
+Driver.Traffic.TimeGapMax = 5.0
+Driver.Traffic.DistMin = 1
+Driver.Traffic.DistMax = 250
+Driver.Traffic.EcoCoef = 0.75
+Driver.Traffic.Overtake.Rate = 1
+Driver.Traffic.Overtake.dSpeedMin = 10
+Driver.Traffic.Overtake.Multilane = 1
+Driver.Traffic.Ongoing.FollowVelThresh = 60.0
+Driver.Traffic.Ongoing.OvertakeVelDiff = 20.0
+Driver.Traffic.Overtake.SetIndicator = 1
+Driver.Percept.nObjMax = 4
+Driver.Percept.nLanesMax = 3
+Driver.Percept.UpdRate = 100
+Driver.DecShift.nEngine.MaxSpeed:
+	3000 4000
+	5000 6000
+Driver.DecShift.nEngine.MaxSpeed.UserDefined = 0
+Driver.Acc.VelDepend:
+	20.00 8.17 -11.97 8.98
+	30.00 8.12 -11.97 9.21
+	40.00 7.99 -11.97 9.44
+	50.00 7.69 -11.99 9.68
+	60.00 6.99 -12.02 9.92
+Driver.Acc.VelDepend.UserDefined = 0
+Driver.OutSdcv = 0
+Driver.Knowl.0.Name = Knowledge
+Driver.Knowl.0.Info = Example Driver Knowledge
+Driver.Knowl.0.Mode =
+Driver.Knowl.0.Vehicle =
+Driver.Knowl.0.Testrun =
+Driver.Knowl.0.Friction = 1.0
+Driver.Knowl.0.VehicleLimits.Date =
+Driver.Knowl.0.VehicleLimits.Testrun =
+Driver.Knowl.0.ControllerDyn.Date =
+Driver.Knowl.0.ControllerDyn.Testrun =
+Driver.Knowl.0.RaceAdaption.Date =
+Driver.Knowl.0.RaceAdaption.Testrun =
+Driver.Knowl.0.LearningRate =
+Driver.Knowl.0.Vhcl.ReferencePointType = PoI
+Driver.Knowl.0.Vhcl.Acc:
+Driver.Knowl.0.Vhcl.DrivelineKind =
+Driver.Knowl.0.nEngine.MaxSpeed:
+Driver.Knowl.0.Long.tPreviewAcc = 1.5
+Driver.Knowl.0.Long.tPreviewBra = 0.6
+Driver.Knowl.0.Long.tPreEngDyn =
+Driver.Knowl.0.Long.tPreBraDyn =
+Driver.Knowl.0.Long.tPreEngDead =
+Driver.Knowl.0.Long.tPreBraDead =
+Driver.Knowl.0.Long.ThrottlePfP =
+Driver.Knowl.0.Long.BrakePfP =
+Driver.Knowl.0.Long.SlipMax:
+Driver.Knowl.0.Long.axDragG1 =
+Driver.Knowl.0.Long.vIdle =
+Driver.Knowl.0.Lat.tPreview = 0.8
+Driver.Knowl.0.Lat.tPreDyn =
+Driver.Knowl.0.Lat.tYawPro =
+Driver.Knowl.0.Lat.StWhlTorqueAmplify =
+Driver.Knowl.0.Lat.StWhlTorqueAmplifyC =
+Driver.Knowl.0.Lat.StWhlTorqueAmplifyV =
+Driver.Knowl.0.Lat.LimitSideSlip =
+Driver.Knowl.N = 1
+Traffic.SpeedUnit = kmh
+Traffic.IFF.FName =
+Traffic.IFF.Time.Name =
+Traffic.GenDriverBehavior.FName = Default
+Traffic.0.Name = Pe_F
+Traffic.0.Info:
+	Pedestrian
+Traffic.0.DetectMask = 1 1
+Traffic.0.UpdRate = 200
+Traffic.0.AutoDrv.UpdRate = 200
+Traffic.0.Lighting = 0
+Traffic.0.FreeMotion = 0
+Traffic.0.TrailerName =
+Traffic.0.Template.FName = 2_People/Pedestrian_Female_Casual_01
+Traffic.0.AutoDriver.FName =
+Traffic.0.Routing.Type = Off
+Traffic.0.Routing.ObjId = 11
+Traffic.0.StartPos.Type = Path
+Traffic.0.StartPos.ObjId = 11
+Traffic.0.StartPos = 0.5 -0.5
+Traffic.0.StartPos.Orientation.Type = Relative
+Traffic.0.StartPos.Orientation = 0.0 0.0 0.0
+Traffic.0.Template.Basics.Dimension = 0.32 0.43 1.7
+Traffic.0.Template.Color = 1.0 0.65 0.0
+Traffic.0.nMan = 1
+Traffic.0.Man.Start.Velocity = 0.0
+Traffic.0.Man.Start.StartCond = Vhcl.sRoad>222
+Traffic.0.Man.TreatAtEnd = FreezePos
+Traffic.0.Man.0.nLongSteps = 4
+Traffic.0.Man.0.nLatSteps = 4
+Traffic.0.Man.0.CombinedSteps = 1
+Traffic.0.Man.0.MaxExec = 1
+Traffic.0.Man.0.ConsiderDomain = own
+Traffic.0.Man.0.Transition.Interrupt = end
+Traffic.0.Man.0.Transition.EndCond = end
+Traffic.0.Man.0.Transition.SimultanStart = end
+Traffic.0.Man.0.LongStep.0.Limit = t 12
+Traffic.0.Man.0.LongStep.0.Dyn = s 8
+Traffic.0.Man.0.LongStep.1.Limit = t 2
+Traffic.0.Man.0.LongStep.1.Dyn = VelTransition 4.5 linear
+Traffic.0.Man.0.LongStep.2.Limit = t 8
+Traffic.0.Man.0.LongStep.2.Dyn = a 0
+Traffic.0.Man.0.LongStep.3.Limit = t 5
+Traffic.0.Man.0.LongStep.3.Dyn = VelTransition 0 linear
+Traffic.0.Man.0.LatStep.0.Limit = t 12
+Traffic.0.Man.0.LatStep.1.Limit = t 2
+Traffic.0.Man.0.LatStep.2.Limit = t 8
+Traffic.0.Man.0.LatStep.3.Limit = t 5
+Traffic.1.Name = Pe_M
+Traffic.1.Info:
+	Pedestrian
+Traffic.1.DetectMask = 1 1
+Traffic.1.UpdRate = 200
+Traffic.1.AutoDrv.UpdRate = 200
+Traffic.1.Lighting = 0
+Traffic.1.FreeMotion = 0
+Traffic.1.TrailerName =
+Traffic.1.Template.FName = 2_People/Pedestrian_Male_Casual_01_Retroreflective
+Traffic.1.AutoDriver.FName =
+Traffic.1.Routing.Type = Off
+Traffic.1.Routing.ObjId = 11
+Traffic.1.StartPos.Type = Path
+Traffic.1.StartPos.ObjId = 11
+Traffic.1.StartPos = 0.0 0.2
+Traffic.1.StartPos.Orientation.Type = Relative
+Traffic.1.StartPos.Orientation = 0.0 0.0 0.0
+Traffic.1.Template.Color = 1.0 0.65 0.0
+Traffic.1.nMan = 1
+Traffic.1.Man.Start.Velocity = 0.0
+Traffic.1.Man.Start.StartCond = Vhcl.sRoad>217
+Traffic.1.Man.TreatAtEnd = FreezePos
+Traffic.1.Man.0.nLongSteps = 4
+Traffic.1.Man.0.nLatSteps = 4
+Traffic.1.Man.0.CombinedSteps = 1
+Traffic.1.Man.0.MaxExec = 1
+Traffic.1.Man.0.ConsiderDomain = own
+Traffic.1.Man.0.Transition.Interrupt = end
+Traffic.1.Man.0.Transition.EndCond = end
+Traffic.1.Man.0.Transition.SimultanStart = end
+Traffic.1.Man.0.LongStep.0.Limit = t 12
+Traffic.1.Man.0.LongStep.0.Dyn = s 8.25
+Traffic.1.Man.0.LongStep.1.Limit = t 2
+Traffic.1.Man.0.LongStep.1.Dyn = VelTransition 4 linear
+Traffic.1.Man.0.LongStep.2.Limit = t 8
+Traffic.1.Man.0.LongStep.2.Dyn = a 0
+Traffic.1.Man.0.LongStep.3.Limit = t 5
+Traffic.1.Man.0.LongStep.3.Dyn = VelTransition 0 linear
+Traffic.1.Man.0.LatStep.0.Limit = t 12
+Traffic.1.Man.0.LatStep.1.Limit = t 2
+Traffic.1.Man.0.LatStep.2.Limit = t 8
+Traffic.1.Man.0.LatStep.3.Limit = t 5
+Traffic.2.Name = Pe_C
+Traffic.2.Info:
+	Pedestrian
+Traffic.2.DetectMask = 1 1
+Traffic.2.UpdRate = 200
+Traffic.2.AutoDrv.UpdRate = 200
+Traffic.2.Lighting = 0
+Traffic.2.FreeMotion = 0
+Traffic.2.TrailerName =
+Traffic.2.Template.FName = 2_People/Pedestrian_Female_Child_01_142cm
+Traffic.2.AutoDriver.FName =
+Traffic.2.Routing.Type = Off
+Traffic.2.Routing.ObjId = 11
+Traffic.2.StartPos.Type = Path
+Traffic.2.StartPos.ObjId = 11
+Traffic.2.StartPos = 0.7 0.0
+Traffic.2.StartPos.Orientation.Type = Relative
+Traffic.2.StartPos.Orientation = 0.0 0.0 0.0
+Traffic.2.Template.Color = 1.0 0.65 0.0
+Traffic.2.nMan = 1
+Traffic.2.Man.Start.Velocity = 0.0
+Traffic.2.Man.Start.StartCond = Vhcl.sRoad>199
+Traffic.2.Man.TreatAtEnd = FreezePos
+Traffic.2.Man.0.nLongSteps = 3
+Traffic.2.Man.0.nLatSteps = 3
+Traffic.2.Man.0.CombinedSteps = 1
+Traffic.2.Man.0.MaxExec = 1
+Traffic.2.Man.0.ConsiderDomain = own
+Traffic.2.Man.0.Transition.Interrupt = end
+Traffic.2.Man.0.Transition.EndCond = end
+Traffic.2.Man.0.Transition.SimultanStart = end
+Traffic.2.Man.0.LongStep.0.Limit = t 8
+Traffic.2.Man.0.LongStep.0.Dyn = s 7.75
+Traffic.2.Man.0.LongStep.1.Limit = t 2
+Traffic.2.Man.0.LongStep.1.Dyn = a 2
+Traffic.2.Man.0.LongStep.2.Limit = t 10
+Traffic.2.Man.0.LongStep.2.Dyn = a -0.4
+Traffic.2.Man.0.LatStep.0.Limit = t 8
+Traffic.2.Man.0.LatStep.1.Limit = t 2
+Traffic.2.Man.0.LatStep.2.Limit = t 10
+Traffic.3.Name = Bi_F
+Traffic.3.Info:
+	Bicycle
+Traffic.3.DetectMask = 1 1
+Traffic.3.UpdRate = 200
+Traffic.3.AutoDrv.UpdRate = 200
+Traffic.3.Lighting = 0
+Traffic.3.FreeMotion = 0
+Traffic.3.TrailerName =
+Traffic.3.Template.FName = 2_People/Cyclist_Female_01
+Traffic.3.AutoDriver.FName =
+Traffic.3.Routing.Type = Route
+Traffic.3.Routing.ObjId = 236
+Traffic.3.StartPos.Type = Route
+Traffic.3.StartPos.ObjId = 236
+Traffic.3.StartPos = 300.00 -0.5
+Traffic.3.StartPos.Orientation.Type = Relative
+Traffic.3.StartPos.Orientation = 0.0 0.0 0.0
+Traffic.3.Template.Color = 1.0 0.8 0.0
+Traffic.3.nMan = 0
+Traffic.3.Man.Start.Velocity = 15
+Traffic.3.Man.TreatAtEnd = FreezePos
+Traffic.4.Name = Bi_M
+Traffic.4.Info:
+	Bicycle
+Traffic.4.DetectMask = 1 1
+Traffic.4.UpdRate = 200
+Traffic.4.AutoDrv.UpdRate = 200
+Traffic.4.Lighting = 0
+Traffic.4.FreeMotion = 0
+Traffic.4.TrailerName =
+Traffic.4.Template.FName = 2_People/Cyclist_Male_01
+Traffic.4.AutoDriver.FName =
+Traffic.4.Routing.Type = Route
+Traffic.4.Routing.ObjId = 235
+Traffic.4.StartPos.Type = Route
+Traffic.4.StartPos.ObjId = 235
+Traffic.4.StartPos = 190.00 -0.5
+Traffic.4.StartPos.Orientation.Type = Relative
+Traffic.4.StartPos.Orientation = 0.0 0.0 0.0
+Traffic.4.Template.Color = 1.0 0.8 0.0
+Traffic.4.nMan = 1
+Traffic.4.Man.Start.Velocity = 15
+Traffic.4.Man.TreatAtEnd = FreezePos
+Traffic.4.Man.0.nLongSteps = 2
+Traffic.4.Man.0.nLatSteps = 2
+Traffic.4.Man.0.CombinedSteps = 1
+Traffic.4.Man.0.MaxExec = 1
+Traffic.4.Man.0.ConsiderDomain = own
+Traffic.4.Man.0.Transition.Interrupt = end
+Traffic.4.Man.0.Transition.EndCond = end
+Traffic.4.Man.0.Transition.SimultanStart = end
+Traffic.4.Man.0.LongStep.0.Limit = t 23
+Traffic.4.Man.0.LongStep.0.Dyn = VelTransition 20 linear
+Traffic.4.Man.0.LongStep.1.Limit = t 20
+Traffic.4.Man.0.LongStep.1.Dyn = VelTransition 20 linear
+Traffic.4.Man.0.LatStep.0.Limit = t 23
+Traffic.4.Man.0.LatStep.0.Sup = sinus 0.3 3
+Traffic.4.Man.0.LatStep.1.Limit = t 20
+Traffic.5.Name = S_Pe_M1
+Traffic.5.Info:
+	Pedestrian
+Traffic.5.DetectMask = 1 1
+Traffic.5.Template.ObjectKind = StatWithName
+Traffic.5.UpdRate = 200
+Traffic.5.AutoDrv.UpdRate = 200
+Traffic.5.Lighting = 0
+Traffic.5.FreeMotion = 0
+Traffic.5.TrailerName =
+Traffic.5.Template.FName = 2_People/Pedestrian_Male_Casual_01_IPG
+Traffic.5.AutoDriver.FName =
+Traffic.5.Routing.Type = Route
+Traffic.5.Routing.ObjId = 235
+Traffic.5.StartPos.Type = Route
+Traffic.5.StartPos.ObjId = 235
+Traffic.5.StartPos = 332.00 5.5
+Traffic.5.StartPos.Orientation.Type = Relative
+Traffic.5.StartPos.Orientation = 0.0 0.0 -90.0
+Traffic.5.Template.Color = 1.0 0.65 0.0
+Traffic.5.nMan = 0
+Traffic.5.Man.Start.Velocity = 0.0
+Traffic.5.Man.TreatAtEnd = FreezePos
+Traffic.6.Name = S_Pe_M2
+Traffic.6.Info:
+	Pedestrian
+Traffic.6.DetectMask = 1 1
+Traffic.6.Template.ObjectKind = StatWithName
+Traffic.6.UpdRate = 200
+Traffic.6.AutoDrv.UpdRate = 200
+Traffic.6.Lighting = 0
+Traffic.6.FreeMotion = 0
+Traffic.6.TrailerName =
+Traffic.6.Template.FName = 2_People/Pedestrian_Male_Casual_01_IPG
+Traffic.6.AutoDriver.FName =
+Traffic.6.Routing.Type = Route
+Traffic.6.Routing.ObjId = 235
+Traffic.6.StartPos.Type = Route
+Traffic.6.StartPos.ObjId = 235
+Traffic.6.StartPos = 332.75 5.5
+Traffic.6.StartPos.Orientation.Type = Relative
+Traffic.6.StartPos.Orientation = 0.0 0.0 -90.0
+Traffic.6.Template.Color = 1.0 0.65 0.0
+Traffic.6.nMan = 0
+Traffic.6.Man.Start.Velocity = 0.0
+Traffic.6.Man.TreatAtEnd = FreezePos
+Traffic.7.Name = S_Pe_M3
+Traffic.7.Info:
+	Pedestrian
+Traffic.7.DetectMask = 1 1
+Traffic.7.Template.ObjectKind = StatWithName
+Traffic.7.UpdRate = 200
+Traffic.7.AutoDrv.UpdRate = 200
+Traffic.7.Lighting = 0
+Traffic.7.FreeMotion = 0
+Traffic.7.TrailerName =
+Traffic.7.Template.FName = 2_People/Pedestrian_Male_Casual_01_IPG
+Traffic.7.AutoDriver.FName =
+Traffic.7.Routing.Type = Route
+Traffic.7.Routing.ObjId = 235
+Traffic.7.StartPos.Type = Route
+Traffic.7.StartPos.ObjId = 235
+Traffic.7.StartPos = 333.50 5.5
+Traffic.7.StartPos.Orientation.Type = Relative
+Traffic.7.StartPos.Orientation = 0.0 0.0 -90.0
+Traffic.7.Template.Color = 1.0 0.65 0.0
+Traffic.7.nMan = 0
+Traffic.7.Man.Start.Velocity = 0.0
+Traffic.7.Man.TreatAtEnd = FreezePos
+Traffic.8.Name = VW
+Traffic.8.Info:
+	Compact Car
+Traffic.8.DetectMask = 1 1
+Traffic.8.UpdRate = 200
+Traffic.8.AutoDrv.UpdRate = 100
+Traffic.8.Lighting = 0
+Traffic.8.FreeMotion = 0
+Traffic.8.TrailerName =
+Traffic.8.Template.FName = 1_Vehicles/VW_Beetle_2012_Blue
+Traffic.8.AutoDriver.FName = Car_HDM_Normal
+Traffic.8.Routing.Type = Route
+Traffic.8.Routing.ObjId = 236
+Traffic.8.StartPos.Type = Route
+Traffic.8.StartPos.ObjId = 236
+Traffic.8.StartPos = 248.88 0
+Traffic.8.StartPos.Orientation.Type = Relative
+Traffic.8.StartPos.Orientation = 0.0 0.0 0.0
+Traffic.8.nMan = 1
+Traffic.8.Man.Start.Velocity = 52
+Traffic.8.Man.TreatAtEnd = FreezeVel
+Traffic.8.Man.0.nLongSteps = 1
+Traffic.8.Man.0.nLatSteps = 1
+Traffic.8.Man.0.CombinedSteps = 1
+Traffic.8.Man.0.MaxExec = 1
+Traffic.8.Man.0.ConsiderDomain = own
+Traffic.8.Man.0.Transition.Interrupt = end
+Traffic.8.Man.0.Transition.EndCond = end
+Traffic.8.Man.0.Transition.SimultanStart = end
+Traffic.8.Man.0.LongStep.0.Limit = t 999
+Traffic.8.Man.0.LongStep.0.Dyn = auto 52
+Traffic.8.Man.0.LatStep.0.Limit = t 999
+Traffic.9.Name = Audi
+Traffic.9.Info:
+	Compact Car
+Traffic.9.DetectMask = 1 1
+Traffic.9.UpdRate = 200
+Traffic.9.AutoDrv.UpdRate = 100
+Traffic.9.Lighting = 0
+Traffic.9.FreeMotion = 0
+Traffic.9.TrailerName =
+Traffic.9.Template.FName = 1_Vehicles/Audi_TT_2015
+Traffic.9.AutoDriver.FName = Car_HDM_Normal
+Traffic.9.Routing.Type = Route
+Traffic.9.Routing.ObjId = 236
+Traffic.9.StartPos.Type = Route
+Traffic.9.StartPos.ObjId = 236
+Traffic.9.StartPos = 68.88 -0.02
+Traffic.9.StartPos.Orientation.Type = Relative
+Traffic.9.StartPos.Orientation = 0.0 0.0 0.0
+Traffic.9.nMan = 1
+Traffic.9.Man.Start.Velocity = 50
+Traffic.9.Man.TreatAtEnd = FreezePos
+Traffic.9.Man.0.nLongSteps = 1
+Traffic.9.Man.0.nLatSteps = 1
+Traffic.9.Man.0.CombinedSteps = 1
+Traffic.9.Man.0.MaxExec = 1
+Traffic.9.Man.0.ConsiderDomain = own
+Traffic.9.Man.0.Transition.Interrupt = end
+Traffic.9.Man.0.Transition.EndCond = end
+Traffic.9.Man.0.Transition.SimultanStart = end
+Traffic.9.Man.0.LongStep.0.Limit = t 999
+Traffic.9.Man.0.LongStep.0.Dyn = auto 50
+Traffic.9.Man.0.LatStep.0.Limit = t 999
+Traffic.10.Name = Honda
+Traffic.10.Info:
+	Motorcycle
+Traffic.10.DetectMask = 1 1
+Traffic.10.UpdRate = 200
+Traffic.10.AutoDrv.UpdRate = 100
+Traffic.10.Lighting = 0
+Traffic.10.FreeMotion = 0
+Traffic.10.TrailerName =
+Traffic.10.Template.FName = 1_Vehicles/Honda_CBR600RR_2016_Traffic_Driver
+Traffic.10.AutoDriver.FName = Car_HDM_Normal
+Traffic.10.Routing.Type = Route
+Traffic.10.Routing.ObjId = 236
+Traffic.10.StartPos.Type = Route
+Traffic.10.StartPos.ObjId = 236
+Traffic.10.StartPos = 40.00 -0.02
+Traffic.10.StartPos.Orientation.Type = Relative
+Traffic.10.StartPos.Orientation = 0.0 0.0 0.0
+Traffic.10.nMan = 1
+Traffic.10.Man.Start.Velocity = 50
+Traffic.10.Man.TreatAtEnd = Hide
+Traffic.10.Man.0.nLongSteps = 1
+Traffic.10.Man.0.nLatSteps = 1
+Traffic.10.Man.0.CombinedSteps = 1
+Traffic.10.Man.0.MaxExec = 1
+Traffic.10.Man.0.ConsiderDomain = own
+Traffic.10.Man.0.Transition.Interrupt = end
+Traffic.10.Man.0.Transition.EndCond = end
+Traffic.10.Man.0.Transition.SimultanStart = end
+Traffic.10.Man.0.LongStep.0.Limit = t 999
+Traffic.10.Man.0.LongStep.0.Dyn = auto 50
+Traffic.10.Man.0.LatStep.0.Limit = t 999
+Traffic.11.Name = Bi_M2
+Traffic.11.Info:
+	Bicycle
+Traffic.11.DetectMask = 1 1
+Traffic.11.UpdRate = 200
+Traffic.11.AutoDrv.UpdRate = 200
+Traffic.11.Lighting = 0
+Traffic.11.FreeMotion = 0
+Traffic.11.TrailerName =
+Traffic.11.Template.FName = 2_People/Cyclist_Male_01
+Traffic.11.AutoDriver.FName =
+Traffic.11.Routing.Type = Route
+Traffic.11.Routing.ObjId = 235
+Traffic.11.Routing.UseReferenceRouting = 1
+Traffic.11.StartPos.Type = RelativeRoute
+Traffic.11.StartPos.Reference = Bi_M
+Traffic.11.StartPos = -5 1.5
+Traffic.11.StartPos.Orientation.Type = Relative
+Traffic.11.StartPos.Orientation = 0.0 0.0 0.0
+Traffic.11.nMan = 1
+Traffic.11.Man.Start.Velocity = 20
+Traffic.11.Man.TreatAtEnd = FreezePos
+Traffic.11.Man.0.nLongSteps = 0
+Traffic.11.Man.0.nLatSteps = 1
+Traffic.11.Man.0.StartCond = Time>7
+Traffic.11.Man.0.CombinedSteps = 0
+Traffic.11.Man.0.MaxExec = 1
+Traffic.11.Man.0.ConsiderDomain = own
+Traffic.11.Man.0.Transition.Interrupt = end
+Traffic.11.Man.0.Transition.EndCond = end
+Traffic.11.Man.0.Transition.SimultanStart = end
+Traffic.11.Man.0.LatStep.0.Limit = t 43
+Traffic.11.Man.0.LatStep.0.Dyn = Tracking 0 0
+Traffic.11.Man.0.LatStep.0.Reference = Bi_M any 0
+Traffic.11.Man.0.LatStep.0.CoordinateSystem = road
+Traffic.11.Man.0.LatStep.0.DynamicConstraints.maxSpeed = 2
+Traffic.N = 12
+Traffic.SmartGen.Mode = 0 0 0
+DrivMan.OW.Active = 0
+DrivMan.OW.Quantities =
+DrivMan.OW.StartGearNo = 1
+DrivMan.OW.StartVelocity = 0.0
+DrivMan.OW.GasMax = 0.5
+DrivMan.OW.RefCh = Time
+DrivMan.OW.ConsiderRoadSigns = 0
+DrivMan.OW.sRoute.Offset = 0
+ErrorClass.0.Action = abort
+ErrorClass.0.Save = 0
+ErrorClass.0.WarningLimit = 3 5
+ErrorClass.1.Action = abort
+ErrorClass.1.Save = 0
+ErrorClass.1.WarningLimit = 3 5
+ErrorClass.2.Action = abort
+ErrorClass.2.Save = 0
+ErrorClass.2.WarningLimit = 3 5
+ErrorClass.3.Action = abort
+ErrorClass.3.Save = 0
+ErrorClass.3.WarningLimit = 3 5
+ErrorClass.4.Action = abort
+ErrorClass.4.Save = 0
+ErrorClass.4.WarningLimit = 3 5
+ErrorClass.5.Action = abort
+ErrorClass.5.Save = 0
+ErrorClass.5.WarningLimit = 3 5
+ErrorClass.6.Action = abort
+ErrorClass.6.Save = 0
+ErrorClass.6.WarningLimit = 10 5
+ErrorClass.7.Action = abort
+ErrorClass.7.Save = 0
+ErrorClass.7.WarningLimit = 3 5
+ErrorClass.10.Action = abort
+ErrorClass.10.Save = 0
+ErrorClass.10.WarningLimit = 3 5
+ErrorClass.11.Action = abort
+ErrorClass.11.Save = 0
+ErrorClass.11.WarningLimit = 3 5
+RandomSeed = 12345

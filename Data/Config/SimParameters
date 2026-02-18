@@ -3,3 +3,4 @@ FileIdent = CarMaker-SimParameters 3
 
 
 DStore.OutputQuantities = ADC_test
+GPUSensor.Timeout_s = 15
